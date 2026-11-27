@@ -23,5 +23,3 @@ Have a use case that does not fit neatly into a category? I would like to hear i
 ## Around here
 
 [Luke Steuber](https://github.com/lukeslp) · [Data Poems](https://github.com/data-poems) · [Ambient Time](https://github.com/ambient-time) · [Actually Useful AI](https://github.com/actually-useful-ai) · [One Impossible Thing](https://github.com/one-impossible-thing)
-
-Made by [Luke Steuber](https://lukesteuber.com). Questions or collaboration: [luke@lukesteuber.com](mailto:luke@lukesteuber.com).
